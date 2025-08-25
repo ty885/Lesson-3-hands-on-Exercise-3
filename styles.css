@@ -1,0 +1,11 @@
+
+.container {
+    display: flex;;
+    justify-content: space-evenly;
+    gap: 9px
+  }
+  body{
+    background-color: blueviolet;
+  }
+  
+  
